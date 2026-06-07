@@ -1,0 +1,16 @@
+Student name:raju
+Roll Number:1
+Marks:99
+
+Student name:rohan
+Roll Number:2
+Marks:67
+
+Student name:rohit
+Roll Number:3
+Marks:69
+
+Student name:rakshith
+Roll Number:4
+Marks:79
+
